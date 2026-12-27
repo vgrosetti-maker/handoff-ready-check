@@ -1,0 +1,1 @@
+Synthetic smoke-test notes; no external checkout was attempted.

@@ -1,0 +1,19 @@
+{
+  "name": "handoff-ready-check",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Local, dependency-free checks for AI agent handoffs and artifact receipts.",
+  "type": "module",
+  "bin": {
+    "handoff-ready-check": "./bin/check.js",
+    "handoff-receipt": "./bin/receipt.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "Vitor Gabriel Lirio Rosetti"
+}

@@ -1,0 +1,7 @@
+{
+  "task": "Fix a checkout button that navigates to the wrong page.",
+  "status": "done",
+  "evidence": "Ran npm test; checkout route smoke test and two regression tests passed.",
+  "uncertainty": "No real payment was attempted.",
+  "next_action": "Review the diff and run the checkout smoke test in staging."
+}

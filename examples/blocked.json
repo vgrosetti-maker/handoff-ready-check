@@ -1,0 +1,7 @@
+{
+  "task": "Verify a webhook endpoint.",
+  "status": "blocked",
+  "evidence": "No test run: the sandbox endpoint was unavailable.",
+  "uncertainty": "The endpoint URL is missing; production was not contacted.",
+  "next_action": "Ask for the authorized sandbox endpoint, then run a read-only check."
+}
